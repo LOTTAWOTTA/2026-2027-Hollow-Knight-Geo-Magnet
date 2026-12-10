@@ -1,4 +1,6 @@
-﻿# Hollow Knight Geo Magnet (BepInEx Mod)
+<img width="3840" height="2160" alt="banner" src="https://github.com/user-attachments/assets/861d6b18-4f2e-4797-935d-eab4780fd3e3" />
+
+ # Hollow Knight Geo Magnet (BepInEx Mod)
 
 A small **Hollow Knight** mod that pulls nearby Geo to the player.
 
@@ -95,7 +97,6 @@ You do not need this if you use `release/GeoMagnet.dll`.
 
 - `release/GeoMagnet.dll` - ready-to-use mod file
 - `src/GeoMagnetPlugin.cs` - source code
-- `assets/banner.png` - banner image
 
 ## Notes
 
